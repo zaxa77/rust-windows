@@ -1,0 +1,15 @@
+[package]
+name = "rust-demo"
+version = "0.2.0"
+edition = "2021"
+
+[dependencies]
+eframe = "0.29"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "bmp"] }
+rfd = "0.15"
+trash = "5"
+open = "5"
+
+[profile.release]
+strip = true
+lto = true
